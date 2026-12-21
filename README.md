@@ -1,5 +1,7 @@
 # budget-cli
 
+By William Lovequist
+
 Track spending against monthly category limits. Python 3.8+, stored locally in SQLite.
 
 ```bash
